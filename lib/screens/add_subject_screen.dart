@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 
 import '../providers/add_subject_form_provider.dart';
@@ -69,6 +70,9 @@ class _AddSubjectView extends StatelessWidget {
                         prefixIcon: Icon(Icons.grade_outlined),
                       ),
                       keyboardType: TextInputType.number,
+                      inputFormatters: <TextInputFormatter>[
+                        FilteringTextInputFormatter.digitsOnly,
+                      ],
                       textInputAction: TextInputAction.done,
                       validator: form.validateMark,
                     ),
