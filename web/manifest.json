@@ -1,0 +1,9 @@
+{
+  "name": "Student Grade Tracker",
+  "short_name": "Grade Tracker",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F8F9FF",
+  "theme_color": "#3158D4",
+  "description": "A Flutter student grade tracker app."
+}
