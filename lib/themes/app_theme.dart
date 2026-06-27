@@ -45,7 +45,7 @@ class AppTheme {
       cardTheme: CardThemeData(
         color: _lightColorScheme.surface,
         elevation: 2,
-        margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
@@ -99,7 +99,7 @@ class AppTheme {
       cardTheme: CardThemeData(
         color: _darkColorScheme.surface,
         elevation: 2,
-        margin: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+        margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
       ),
       inputDecorationTheme: InputDecorationTheme(
         filled: true,

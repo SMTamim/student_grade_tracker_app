@@ -42,22 +42,3 @@ flutter create .
 flutter pub get
 flutter run
 ```
-
-## Suggested Git Commit Flow
-
-This project already includes the complete app code. To submit your own public GitHub repository, create a new GitHub repo and push the project.
-
-Example commands:
-
-```bash
-git init
-git add .
-git commit -m "feat: add student grade tracker app"
-git commit --allow-empty -m "fix: finalize validation and delete behavior"
-git commit --allow-empty -m "docs: add app setup instructions"
-git branch -M main
-git remote add origin YOUR_GITHUB_REPO_URL
-git push -u origin main
-```
-
-Replace `YOUR_GITHUB_REPO_URL` with your GitHub repository URL.
